@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Samir Official</title>
+<meta name="description" content="Samir Official: YouTube channel, Facebook page and Telegram channel.">
+<meta name="theme-color" content="#050403">
+<meta property="og:title" content="Samir Official">
+<meta property="og:description" content="Welcome to my official profile.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23050403' stroke='%23d9a62e' stroke-width='4'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' fill='%23f7d878' font-family='serif' font-weight='bold'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--g1:#ffe8a3;--g2:#d6a83b;--g3:#76500c;--ink:#070604}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+@property --a{syntax:'<angle>';inherits:false;initial-value:0deg}
+html{background:var(--ink)}
+body{min-height:100vh;min-height:100svh;display:flex;justify-content:center;color:#fff;font-family:'Outfit',system-ui,sans-serif;overflow-x:hidden;
+  background:radial-gradient(ellipse 95% 58% at 50% -5%,#3a2b0d 0%,#151006 48%,#050403 100%)}
+#dust{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main{position:relative;z-index:1;width:100%;max-width:460px;padding:max(44px,env(safe-area-inset-top)) 22px max(36px,env(safe-area-inset-bottom));text-align:center}
+
+/* avatar */
+.ring{width:184px;height:184px;margin:0 auto;padding:5px;border-radius:50%;
+  background:conic-gradient(from var(--a),var(--g1),var(--g3),var(--g1),var(--g3),var(--g1));
+  box-shadow:0 0 38px rgba(217,166,46,.48),0 0 95px rgba(217,166,46,.20),0 0 0 1px rgba(255,232,163,.16);animation:spin 7s linear infinite}
+@keyframes spin{to{--a:360deg}}
+.face{position:relative;width:100%;height:100%;border-radius:50%;overflow:hidden;background:radial-gradient(circle at 50% 35%,#2b1e08,#080603 70%);display:grid;place-items:center}
+.face img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.face b{font:400 84px/1 'Marcellus',serif;background:linear-gradient(180deg,var(--g1),var(--g3));-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* name */
+h1{margin-top:30px;font:400 clamp(31px,9.4vw,42px)/1.1 'Marcellus',serif;letter-spacing:.07em;color:#fff;text-shadow:0 0 22px rgba(217,166,46,.6)}
+.rule{display:flex;align-items:center;justify-content:center;gap:12px;margin:18px auto 16px;width:78%}
+.rule i{flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--g2))}
+.rule i:last-child{transform:scaleX(-1)}
+.rule s{width:8px;height:8px;background:var(--g1);transform:rotate(45deg);box-shadow:0 0 12px var(--g2)}
+.sub{font-size:16px;font-weight:400;letter-spacing:.04em;color:#fff;opacity:.92}
+
+/* links */
+nav{margin-top:38px;display:grid;gap:18px}
+.btn{position:relative;display:flex;align-items:center;justify-content:center;gap:15px;height:68px;border-radius:20px;overflow:hidden;
+  color:#1b1304;text-decoration:none;font-weight:700;font-size:20px;letter-spacing:.01em;text-shadow:0 1px 0 rgba(255,255,255,.18);
+  background:linear-gradient(135deg,#f4d77d 0%,#c99627 48%,#76500c 100%);
+  box-shadow:inset 0 0 0 1px rgba(255,226,150,.55),inset 0 2px 0 rgba(255,244,205,.35),0 12px 30px rgba(217,166,46,.30),0 0 28px rgba(217,166,46,.24);
+  transition:transform .18s ease,box-shadow .18s ease,filter .18s ease}
+.btn svg{width:29px;height:29px;fill:#1b1304;filter:drop-shadow(0 1px 1px rgba(255,255,255,.18));flex:none}
+.btn:hover{filter:brightness(1.1);box-shadow:inset 0 0 0 1px rgba(255,236,180,.8),inset 0 2px 0 rgba(255,244,205,.4),0 14px 38px rgba(217,166,46,.42),0 0 36px rgba(217,166,46,.36)}
+.btn:active{transform:scale(.97)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.btn::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;transform:skewX(-20deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.5),transparent);opacity:0}
+body.ready .btn::after{animation:sheen 1.1s ease-out forwards;animation-delay:calc(var(--i)*.16s + 1.1s)}
+@keyframes sheen{0%{left:-60%;opacity:1}100%{left:140%;opacity:1}}
+footer{margin-top:44px;font-size:13px;opacity:.55}
+
+/* page reveal (after intro) */
+.rise{opacity:0;transform:translateY(20px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i)*.12s)}
+body.ready .rise{opacity:1;transform:none}
+
+/* intro */
+#intro{position:fixed;inset:0;z-index:20;display:grid;place-items:center;background:#050403;transition:opacity .9s ease,transform .9s ease,visibility .9s}
+#intro.out{opacity:0;transform:scale(1.06);visibility:hidden}
+#intro::before{content:"";position:absolute;width:150vmax;height:150vmax;left:50%;top:50%;margin:-75vmax 0 0 -75vmax;
+  background:conic-gradient(from 0deg,transparent 0 70%,rgba(217,166,46,.24) 80%,transparent 90%);animation:sweep 3s linear infinite}
+@keyframes sweep{to{transform:rotate(360deg)}}
+#intro::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,transparent 0,#030201 62%)}
+.ig{position:relative;z-index:2;text-align:center;padding:0 20px}
+.w{display:block;font:400 17px/1 'Outfit',sans-serif;letter-spacing:.9em;margin-right:-.9em;color:#fff;opacity:0;animation:w 1.5s .25s ease-out forwards}
+@keyframes w{0%{opacity:0;letter-spacing:1.4em}100%{opacity:.9;letter-spacing:.9em}}
+.n{display:block;margin-top:22px;font:400 clamp(28px,8.8vw,58px)/1 'Marcellus',serif;letter-spacing:.06em;color:#fff;white-space:nowrap}
+.n span{display:inline-block;opacity:0;transform:translateY(16px) scale(.9);filter:blur(10px);animation:l .9s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(1s + var(--k)*.07s);text-shadow:0 0 26px rgba(217,166,46,.75)}
+@keyframes l{to{opacity:1;transform:none;filter:blur(0)}}
+.ln{display:block;height:2px;width:0;margin:26px auto 0;background:linear-gradient(90deg,transparent,var(--g1),transparent);box-shadow:0 0 18px var(--g2);animation:ln 1.2s 1.7s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes ln{to{width:min(78vw,380px)}}
+
+@media (prefers-reduced-motion:reduce){
+  #intro{display:none}
+  .ring{animation:none}
+  .rise{opacity:1;transform:none;transition:none}
+  .btn::after{display:none}
+}
+</style>
+</head>
+<body>
+
+<div id="intro" aria-hidden="true">
+  <div class="ig">
+    <span class="w">WELCOME</span>
+    <span class="n" id="iname"></span>
+    <i class="ln"></i>
+  </div>
+</div>
+
+<canvas id="dust" aria-hidden="true"></canvas>
+
+<main>
+  <div class="ring rise" style="--i:0">
+    <div class="face">
+      <b>S</b>
+      <!-- Put your photo in this folder as profile.jpg and it will show here automatically -->
+      <img src="profile.jpg" alt="Samir Official" onerror="this.remove()">
+    </div>
+  </div>
+
+  <h1 class="rise" style="--i:1">SAMIR OFFICIAL</h1>
+  <div class="rule rise" style="--i:2"><i></i><s></s><i></i></div>
+  <p class="sub rise" style="--i:2">Welcome to my official profile</p>
+
+  <nav>
+    <a class="btn rise" style="--i:3" href="https://youtube.com/@samirvaiyt54?si=g0vBM-Z-2mC7Va6Q" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+      YouTube Channel
+    </a>
+    <a class="btn rise" style="--i:4" href="https://www.facebook.com/share/1CYxmbKjnh/" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+      Facebook Page
+    </a>
+    <a class="btn rise" style="--i:5" href="https://t.me/samirofficial54" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+      Telegram Channel
+    </a>
+  </nav>
+
+  <footer class="rise" style="--i:6">© 2026 Samir Official</footer>
+</main>
+
+<script>
+(function () {
+  var body = document.body, intro = document.getElementById('intro');
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // build the intro name letter by letter
+  var nm = document.getElementById('iname'), txt = 'SAMIR OFFICIAL';
+  for (var i = 0; i < txt.length; i++) {
+    var s = document.createElement('span');
+    s.style.setProperty('--k', i);
+    s.textContent = txt[i] === ' ' ? '\u00a0' : txt[i];
+    nm.appendChild(s);
+  }
+
+  var seen = false;
+  try { seen = sessionStorage.getItem('so_intro') === '1'; } catch (e) {}
+
+  var done = false;
+  function finish() {
+    if (done) return; done = true;
+    try { sessionStorage.setItem('so_intro', '1'); } catch (e) {}
+    intro.classList.add('out');
+    body.classList.add('ready');
+    setTimeout(function () { intro.style.display = 'none'; }, 1000);
+  }
+  if (reduce || seen) { intro.style.display = 'none'; body.classList.add('ready'); done = true; }
+  else { setTimeout(finish, 3600); intro.addEventListener('click', finish); }
+
+  // gold dust
+  if (reduce) return;
+  var c = document.getElementById('dust'), x = c.getContext('2d'), w, h, d = Math.min(window.devicePixelRatio || 1, 2), p = [];
+  function rs() { w = c.width = innerWidth * d; h = c.height = innerHeight * d; }
+  addEventListener('resize', rs); rs();
+  for (var k = 0; k < 30; k++) p.push({ x: Math.random(), y: Math.random(), r: Math.random() * 1.6 + .5, s: Math.random() * .0004 + .00015, a: Math.random() * .5 + .25, o: Math.random() * 6 });
+  function f(t) {
+    x.clearRect(0, 0, w, h);
+    for (var i = 0; i < p.length; i++) {
+      var o = p[i];
+      o.y -= o.s; if (o.y < -.02) { o.y = 1.02; o.x = Math.random(); }
+      x.beginPath();
+      x.arc((o.x + Math.sin(t / 2200 + o.o) * .02) * w, o.y * h, o.r * d, 0, 6.2832);
+      x.fillStyle = 'rgba(247,216,120,' + (o.a * (.55 + .45 * Math.sin(t / 800 + o.o))).toFixed(3) + ')';
+      x.shadowColor = '#d9a62e'; x.shadowBlur = 8 * d;
+      x.fill();
+    }
+    requestAnimationFrame(f);
+  }
+  requestAnimationFrame(f);
+})();
+</script>
+</body>
+</html>
